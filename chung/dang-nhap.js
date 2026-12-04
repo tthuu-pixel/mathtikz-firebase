@@ -104,7 +104,7 @@
   })();
 
   /* ---------------- Tiện ích giao diện ---------------- */
-  var LOGO = '<img class="logo" src="favicon.svg" alt="">';
+  var LOGO = '<img class="logo" src="favicon.svg?v=2" alt="">';
   var TEN_VAI_TRO = { admin: 'Chủ kho', nguoidung: 'Thành viên' };
   function thoatHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
