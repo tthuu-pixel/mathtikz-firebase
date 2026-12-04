@@ -41,3 +41,9 @@ Dán nội dung `firestore.rules` vào Firebase → Firestore → Rules → Publ
 
 ## Cập nhật web
 Các trang nạp `chung/*.js`, `trang/*.js` kèm `?v=...`. Mỗi lần đổi mã, tăng giá trị `v` trong mọi file `.html` để trình duyệt không dùng bản cũ trong bộ nhớ đệm (GitHub Pages cho phép đệm 10 phút).
+
+## Cài trên laptop (Windows)
+- Tải `cai-dat-windows/MATHTIKZ-Setup.exe` (hoặc mở `https://tthuu-pixel.github.io/mathtikz-firebase/cai-dat-windows/MATHTIKZ-Setup.exe`), chạy và bấm Cài đặt. Không cần quyền admin.
+- Bộ cài tạo biểu tượng MATHTIKZ ở Desktop và Start Menu; bấm vào sẽ mở web trong cửa sổ ứng dụng riêng của Edge (hoặc Chrome), nên đăng nhập Google và Đồng bộ kho-tikz chạy như trên web, web cập nhật là app cập nhật theo.
+- Gỡ: Settings → Apps → MATHTIKZ → Uninstall.
+- Build lại: `makensis cai-dat-windows/mathtikz.nsi`.
