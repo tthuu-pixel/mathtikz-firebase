@@ -9,7 +9,7 @@ Unicode true
 !include "LogicLib.nsh"
 
 !define TEN "MATHTIKZ"
-!define PHIEN_BAN "1.0.0"
+!define PHIEN_BAN "1.1.0"
 !define DIA_CHI "https://tthuu-pixel.github.io/mathtikz-firebase/"
 !define KHOA_GO "Software\Microsoft\Windows\CurrentVersion\Uninstall\MATHTIKZ"
 
